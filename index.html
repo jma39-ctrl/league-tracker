@@ -252,6 +252,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--faint);f
 <footer><div class="wrap" id="foot"></div></footer>
 
 <script>
+if (location.protocol === "http:" && !/^(localhost|127\.)/.test(location.hostname)) location.replace("https://" + location.host + location.pathname + location.hash);
 /* Data lives in data.json, encrypted with the league passcode. Nothing below runs until it is unlocked. */
 const KEY = "aloo-pass";
 const un = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
